@@ -53,13 +53,13 @@
 
       // 2) spread: ก๊อปอาร์เรย์เดิมแล้วเพิ่มของใหม่ (ไม่แก้ menu เดิม)
       const newItem = { id: 5, name: "Americano", price: 55, category: "coffee", inStock: true };
-      const allMenu = menu; // TODO A2: ใช้ spread สร้างอาร์เรย์ใหม่จาก menu แล้วต่อด้วย newItem
+      const allMenu = [...menu, newItem]; // TODO A2: ใช้ spread สร้างอาร์เรย์ใหม่จาก menu แล้วต่อด้วย newItem
 
       // 3) filter: เลือกเฉพาะเมนูที่มีของและราคาไม่เกิน 80 บาท
-      const available = allMenu; // TODO A3: ใช้ filter ให้เหลือเฉพาะ inStock เป็น true และ price <= 80
+      const available = allMenu.filter((m) => m.inStock && m.price <= 80); // TODO A3: ใช้ filter ให้เหลือเฉพาะ inStock เป็น true และ price <= 80
 
       // 4) map + destructuring: แปลงแต่ละรายการเป็นข้อความ "ชื่อ - ราคา บาท"
-      const lines = available.map((item) => item.name); // TODO A4: ใช้ destructuring ({ name, price }) และ template literal
+      const lines = available.map(({ name, price }) => `${name} - ${price} บาท`); // TODO A4: ใช้ destructuring ({ name, price }) และ template literal
 
       // 5) reduce: รวมราคา
       const total = available.reduce((sum, item) => sum + item.price, 0);
