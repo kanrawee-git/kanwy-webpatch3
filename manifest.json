@@ -1,0 +1,39 @@
+{
+  "background_color": "#ffffff",
+  "description": "study nodejs, react, nextjs, tailwindcss, and more",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Kanwy",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Kanwy",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://kanwy-webpatch3.vercel.app/icon.png?icon.0jlpxisop4y-6.png",
+      "type": "image/png",
+      "sizes": "810x1080",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 810,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    },
+    {
+      "src": "https://kanwy-webpatch3.vercel.app/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
