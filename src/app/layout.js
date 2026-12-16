@@ -14,6 +14,7 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "Kanwy",
   description: "study nodejs, react, nextjs, tailwindcss, and more",
+  manifest: "/manifest.json",
 };
 
 export default function RootLayout({ children }) {
