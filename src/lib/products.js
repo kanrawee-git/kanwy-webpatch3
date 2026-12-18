@@ -21,5 +21,5 @@ export const products = [
   { id: 11, name: "Lemon Tea", description: "ชาดำรสเข้มข้นผสานกับความเปรี้ยวสดชื่นของน้ำมะนาวแท้ ให้รสชาติเปรี้ยวอมหวานลงตัว หอมกลิ่นเลมอน ดื่มแล้วสดชื่นตื่นตัว"
     , price: 70, category: "🧋Tea", inStock: true, image: "/image/lemontea.jpg", tag: "#สดชื่น" },
   { id: 12, name: "Peach Tea", description: "ชาคุณภาพดีผสานความหอมหวานฉ่ำของลูกพีช ให้รสชาติหวานอมเปรี้ยวนิดๆ ดื่มง่าย สดชื่น และได้กลิ่นผลไม้ชัดเจนในทุกคำ"
-    , price: 75, category: "🧋Tea", inStock: true, image: "/image/peachtea.png", tag: "#ผลไม้" }
+    , price: 75, category: "🧋Tea", inStock: true, image: "/image/PeachTea.png", tag: "#ผลไม้" }
 ];
